@@ -1,0 +1,80 @@
+[
+  {
+    "id": "meter_001",
+    "verse_slp1": "kaScit kAntAvirahaguruNA svADikArapramattaH",
+    "correct_meter": "mandAkrAntA",
+    "wrong_answer": "malinI"
+  },
+  {
+    "id": "meter_002",
+    "verse_slp1": "SApenAstaMgamitamahimA varzaBogyeNa BartuH",
+    "correct_meter": "mandAkrAntA",
+    "wrong_answer": "kusumitalatAvellitA"
+  },
+  {
+    "id": "meter_005",
+    "verse_slp1": "mandaM mandaM nudati pavanaS cAnukUlo yaTA tvAm",
+    "correct_meter": "mandAkrAntA",
+    "wrong_answer": "vasantatilakA"
+  },
+  {
+    "id": "meter_007",
+    "verse_slp1": "kaScid DIraH praTamavirahe sa smarArtaH sakAmaH",
+    "correct_meter": "mandAkrAntA",
+    "wrong_answer": "fzaBagajavilasita"
+  },
+  {
+    "id": "meter_008",
+    "verse_slp1": "tasyAs tIvravyaTita hfdayaH so'nunItaH sa paScAt",
+    "correct_meter": "mandAkrAntA",
+    "wrong_answer": "induvadanA"
+  },
+  {
+    "id": "meter_009",
+    "verse_slp1": "niSSezacyutacandanaM stanataTaM nirmfzwarAgo'DaraH",
+    "correct_meter": "SArdulavikrIqita",
+    "wrong_answer": "mandAkrAntA"
+  },
+  {
+    "id": "meter_010",
+    "verse_slp1": "vApIm anuprApya samfddHapaGkAm",
+    "correct_meter": "indravajrA",
+    "wrong_answer": "jalaDaramAlA"
+  },
+  {
+    "id": "meter_011",
+    "verse_slp1": "ananta SAradGana vfndam EtAt",
+    "correct_meter": "upendravajrA",
+    "wrong_answer": "vidyunmAlA"
+  },
+  {
+    "id": "meter_012",
+    "verse_slp1": "vande gurUNAM caraNAravinde",
+    "correct_meter": "indravajrA",
+    "wrong_answer": "mattamayUra"
+  },
+  {
+    "id": "meter_016",
+    "verse_slp1": "mAtaH samastajagatAM maDukEwaBAreH",
+    "correct_meter": "vasantatilakA",
+    "wrong_answer": "candrikA"
+  },
+  {
+    "id": "meter_022",
+    "verse_slp1": "yA kundendutuzArahAradavalA yA SuBravastrAvftA",
+    "correct_meter": "SArdulavikrIqita",
+    "wrong_answer": "AKyAnikI"
+  },
+  {
+    "id": "meter_023",
+    "verse_slp1": "SvetApadmavibodHam AgatavatA SItAMSunA candramA",
+    "correct_meter": "SArdulavikrIqita",
+    "wrong_answer": "kusumitalatAvellitA"
+  },
+  {
+    "id": "meter_036",
+    "verse_slp1": "karAravindena padAravindaM muKAravinde viniveSayantam",
+    "correct_meter": "upendravajrA",
+    "wrong_answer": "priyaMvadA"
+  }
+]

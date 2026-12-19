@@ -1,0 +1,27 @@
+# secrets, never commit
+.akey
+.okey
+.gkey
+*.key
+
+# local env / caches
+__pycache__/
+*.pyc
+.DS_Store
+data/vidyut-data/
+
+# scratch + run-time (artifact-prone) outputs; publish only clean results
+results/*
+!results/raw_*_full.json
+!results/FINAL_SUMMARIES.json
+
+# one-off diagnostics (not part of the benchmark)
+harness/diag.py
+harness/confirm.py
+harness/sonnet_diag.py
+harness/sonnet_empty_diag.py
+harness/gemini_probe.py
+harness/gemini_min.py
+harness/openai_probe.py
+harness/list_openai.py
+harness/run_experiment.py
